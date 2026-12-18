@@ -1,0 +1,33 @@
+bespoke ontology (`the kitchen`) — embeddinggemma-biomed-mi50-p150a
+Copyright 2026 bespoke ontology (`the kitchen`)
+
+Co-authorship Attribution:
+This software, bare-metal verification suite, Edition A Zero-PII Study Monograph,
+and Edition A.1 Adversarial Peer-Review & 6-Gate Silicon Remediation Dossier are
+co-authored by bespoke ontology (`the kitchen`), DeepSeek-V4.1-Flash-1214, and
+Google DeepMind / Gemini (`Gemini Carbon` & `Gemini Neon`) & Antigravity.
+
+This product includes pure-C++17, AMD gfx906 HIP, and Tenstorrent TT-Metalium
+bare-metal software developed by bespoke ontology (`the kitchen`) in
+co-engineering partnership with DeepSeek-V4.1-Flash-1214 and Google DeepMind /
+Gemini (`Gemini Carbon` & `Gemini Neon`) & Antigravity.
+
+Upstream Model & Reference Attribution (Apache-2.0 Section 4(b) Notice):
+- Upstream multimodal biomedical foundation checkpoint:
+  `google/embeddinggemma-biomed` (Health AI Developer Foundations, HAI-DEF
+  Terms of Use: https://developers.google.com/health-ai-developer-foundations/terms).
+  NO upstream Google model weights are redistributed in this repository; users
+  must acquire weights directly from `google/embeddinggemma-biomed` or the
+  companion quantized derivative `kapitoshkina-ai/EmbeddingGemma-Biomed-WHT128-HLUT4`
+  under HAI-DEF Terms.
+- Upstream reference notebooks & `canonical_genes.tsv` (`18,080` HGNC symbols):
+  `Google-Health/embeddinggemma-biomed` (Apache License, Version 2.0).
+- Local bare-metal engine modifications and original pure-C++17 / HIP / TT-Metalium
+  implementations (`eg_gguf.hpp`, `eg_tokenizer.*`, `sc_canonical_serializer.*`,
+  `eg_image.hpp`, `eg_hlut4.hpp`, `eg_stats.hpp`, `eg_http_guards.hpp`,
+  `eg_cpu_fp32_encoder.*`, `hip_gfx906_fp32_encoder.*`,
+  `tt_blackhole_l1_sram_encoder.cpp`, `embeddinggemma_biomed_fe.cpp`,
+  `eg_gate0_metrology.cpp`, `eg_study1_single_cell.cpp`,
+  `eg_studies234_multimodal.cpp`, `eg_study5_edition_b_vault.cpp`,
+  `eg_zero_pii_verifier.cpp`, and `tools/*`) are licensed strictly under the
+  Apache License, Version 2.0.
