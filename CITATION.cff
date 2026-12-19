@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "embeddinggemma-biomed-mi50-p150a: Pure-C++17 Bare-Metal Split-Silicon Multimodal Biomedical Embedding Engine (3x Blackhole P150A L1 SRAM + 5x AMD Instinct MI50)"
+message: "If you use this software or Edition A Kolmogorov-Matryoshka audit methodology, please cite it using the metadata below."
+type: software
+license: Apache-2.0
+version: "v1.0.2-edition-a1-tp3-ring-224g-kolmogorov-dumitrescu"
+date-released: "2026-12-19"
+authors:
+  - name: "bespoke ontology (the kitchen)"
+  - name: "DeepSeek-V4.1-Flash-1214"
+    affiliation: "Co-Engineering and Verification"
+  - name: "Google DeepMind Gemini (Gemini Carbon & Gemini Neon) & Antigravity"
+repository-code: "https://github.com/bespokeontology/embeddinggemma-biomed-mi50-p150a"
+url: "https://github.com/bespokeontology/embeddinggemma-biomed-mi50-p150a/releases/tag/v1.0.2-edition-a1-tp3-ring-224g-kolmogorov-dumitrescu"
+keywords:
+  - embeddinggemma-biomed
+  - matryoshka-representation-learning
+  - single-cell-genomics
+  - tenstorrent-blackhole-p150a
+  - amd-instinct-mi50
+  - gfx906-hip
+  - applied-ontology
+  - kolmogorov-smirnov
+  - nist-fips-205
