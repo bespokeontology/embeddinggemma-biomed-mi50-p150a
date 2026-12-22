@@ -1,0 +1,51 @@
+{
+  "schema": "bespoke-ontology.final-release-assertions.v1",
+  "release_date": "2026-12-18",
+  "endpoints": {
+    "huggingface": "https://huggingface.co/kapitoshkina-ai/EmbeddingGemma-Biomed-WHT128-HLUT4",
+    "track1": "https://github.com/bespokeontology/embeddinggemma-biomed-mi50-p150a",
+    "track2": "https://github.com/bespokeontology/embeddinggemma-biomed-tpu",
+    "track3": "https://github.com/bespokeontology/embeddinggemma-biomed-cuda-spark"
+  },
+  "readme_bytes": {
+    "hf": 65730,
+    "track1": 62935,
+    "track2": 62935,
+    "track3": 62930
+  },
+  "http2_status": 200,
+  "aer_total": 0,
+  "aer_nonfatal_fatal_total": 0,
+  "aer_correctable_historical_total": 196138,
+  "edac_ue": 0,
+  "unsigned_count": 0,
+  "audit_pack_manifest_entries": 56,
+  "audit_pack_files": 21,
+  "slhdsa_sig_bytes": 29792,
+  "slhdsa_algorithm": "SLH-DSA-SHA2-256s",
+  "slhdsa_pk_root": "7910930707fa52a86b0e56f8441f513d355eddbdf07b68dd243ba699bb2ba0de",
+  "not_supplied_hits": 0,
+  "synthetic_foundation_selftest_only": false,
+  "kdm_real_empirical": {
+    "n_cross_silicon_cosines": 9,
+    "n_per_document_deltas": 28,
+    "d_ks": 0.2,
+    "discrete_kld_nats": 0.0,
+    "triad_concordance_holds": true
+  },
+  "sub_isa_gates": "9/9",
+  "sub_isa_canaries": "9/9",
+  "california_gates": "17/17",
+  "iso_standards": 22,
+  "code_guard_tests": "37/37",
+  "merkle": {
+    "datasets": 3,
+    "files": 3,
+    "leaves": 134,
+    "super_root_prefix": "0d475baaab5943ed"
+  },
+  "dhf_zip_compactions": 0,
+  "dhf_zip_turns_completed": 2,
+  "device_shm_hf_tok_count": 0,
+  "aer_scope_note": "AER_TOTAL counts PCIe fatal+nonfatal uncorrectable errors only; historical correctable counters are reported separately and are not hardware failures."
+}
